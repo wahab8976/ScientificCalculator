@@ -1,0 +1,15 @@
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\MainWindow.baml
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\MainWindow.g.cs
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\App.g.cs
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator_MarkupCompile.cache
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.g.resources
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\bin\Debug\Calculator.exe.config
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\bin\Debug\Calculator.exe
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\bin\Debug\Calculator.pdb
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.exe
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.pdb
+F:\CodeSpace\University Tasks\APT\Calculator\Calculator\obj\Debug\Calculator.exe.config
